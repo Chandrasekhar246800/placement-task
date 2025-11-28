@@ -23,7 +23,6 @@
     color: white;
 }
 
-/* Hover effect for better UX */
 .nav-item a:hover {
     background-color: #555;
 }
