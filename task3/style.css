@@ -1,0 +1,33 @@
+.nav-menu {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    background-color: #333;
+    text-align: center;
+}
+
+.nav-item {
+    display: inline-block;
+}
+
+.nav-item a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.nav-item.active {
+    background-color: #007BFF;
+    color: white;
+}
+
+/* Hover effect for better UX */
+.nav-item a:hover {
+    background-color: #555;
+}
+
+.nav-item.active a:hover {
+    background-color: #0056b3;
+}
